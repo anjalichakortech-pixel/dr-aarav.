@@ -44,3 +44,22 @@ input,select,textarea{width:100%;padding:.8rem 1rem;border-radius:12px;border:1p
     color: white;
     text-decoration: underline;
 }
+#bottomBtn {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 45px;
+    height: 45px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    font-size: 25px;
+    cursor: pointer;
+    z-index: 999;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+#bottomBtn:hover {
+    background: #1e40af;
+}
