@@ -67,3 +67,9 @@ ${open&&h`<div className="lg:hidden flex flex-col px-5 pb-4">${links}</div>`}
 <div className="relative h-64 rounded-3xl overflow-hidden glass grid place-items-center" style=${{backgroundImage:"linear-gradient(var(--line) 2px,transparent 2px),linear-gradient(90deg,var(--line) 2px,transparent 2px)",backgroundSize:"40px 40px"}}><div className="text-center"><div className="text-5xl animate-bounce">📍</div><b>Google Maps placeholder</b></div></div></div><${Booking}/></div><//></main>
 <footer className="hero px-5 py-12 text-center"><div className="serif text-2xl mb-4">Dr. Aarav Mehta</div><div className="flex justify-center gap-4 mb-5">${[["in","LinkedIn","https://www.linkedin.com"],["𝕏","X","https://x.com"],["f","Facebook","https://www.facebook.com"],["◎","Instagram","https://www.instagram.com"]].map(([i,n,u])=>h`<a key=${n} href=${u} target="_blank" rel="noopener" aria-label=${n} className="btn sec !p-0 w-11 h-11 grid place-content-center">${i}</a>`)}</div><p className="text-sm opacity-75">© 2026 Dr. Aarav Mehta. A fictional profile for demonstration. Portrait is a representative stock photo from Unsplash.</p></footer><//>`}
 ReactDOM.createRoot(document.getElementById("root")).render(h`<${App}/>`);
+document.getElementById("bottomBtn").addEventListener("click", function() {
+    window.scrollTo({
+        top: document.body.scrollHeight,
+        behavior: "smooth"
+    });
+});
