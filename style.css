@@ -44,7 +44,8 @@ input,select,textarea{width:100%;padding:.8rem 1rem;border-radius:12px;border:1p
     color: white;
     text-decoration: underline;
 }
-#bottomBtn {
+/* Back to Top Button */
+#backToTop {
     position: fixed;
     bottom: 25px;
     right: 25px;
@@ -56,10 +57,13 @@ input,select,textarea{width:100%;padding:.8rem 1rem;border-radius:12px;border:1p
     border-radius: 50%;
     font-size: 25px;
     cursor: pointer;
+    display: none;
     z-index: 999;
     box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    transition: 0.3s;
 }
 
-#bottomBtn:hover {
+#backToTop:hover {
     background: #1e40af;
+    transform: translateY(-4px);
 }
