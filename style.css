@@ -1,0 +1,22 @@
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#fff;--alt:#eef7fd;--ink:#071a33;--mute:#4a5d75;--card:rgba(255,255,255,.72);--line:rgba(7,26,51,.12);--teal:#0b8f83}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#06132a;--alt:#0a1d3a;--ink:#f2f8ff;--mute:#a9bdd6;--card:rgba(255,255,255,.05);--line:rgba(143,211,255,.18);--teal:#3fd6c4}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#06132a;--alt:#0a1d3a;--ink:#f2f8ff;--mute:#a9bdd6;--card:rgba(255,255,255,.05);--line:rgba(143,211,255,.18);--teal:#3fd6c4}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Manrope,system-ui,sans-serif;line-height:1.65;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#071a33;z-index:60}
+h1,h2,h3,.serif{font-family:Fraunces,Georgia,serif;line-height:1.12;font-weight:600}
+h2{font-size:clamp(2rem,4.5vw,3.2rem);margin-bottom:2.5rem;max-width:20ch}
+.mute{color:var(--mute)}.teal{color:var(--teal)}
+.glass{background:var(--card);border:1px solid var(--line);backdrop-filter:blur(16px)}
+.tilt{transition:transform .25s,box-shadow .25s}.tilt:hover{box-shadow:0 30px 60px -25px rgba(18,181,165,.55)}
+.btn{display:inline-block;padding:.85rem 1.6rem;border-radius:99px;font-weight:700;transition:transform .2s,box-shadow .2s;cursor:pointer}
+.btn:hover{transform:translateY(-3px);box-shadow:0 0 34px rgba(63,214,196,.7)}
+.pri{background:linear-gradient(100deg,#3fd6c4,#8fd3ff);color:#071a33}
+.sec{border:1px solid rgba(143,211,255,.5);color:#fff}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #3fd6c4;outline-offset:3px}
+.hero{background:radial-gradient(circle at 80% 30%,#12507a 0,transparent 45%),radial-gradient(circle at 10% 90%,#0b5d5a 0,transparent 40%),#071a33;color:#fff}
+.ecg{stroke-dasharray:1600;animation:draw 6s linear infinite}@keyframes draw{from{stroke-dashoffset:1600}to{stroke-dashoffset:-1600}}
+.float{position:absolute;animation:bob 7s ease-in-out infinite;color:#8fd3ff;opacity:.35;pointer-events:none}@keyframes bob{50%{transform:translateY(-26px) rotate(14deg)}}
+.ring{position:absolute;border-radius:50%;border:1px dashed rgba(143,211,255,.45);animation:spin 40s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+input,select,textarea{width:100%;padding:.8rem 1rem;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
